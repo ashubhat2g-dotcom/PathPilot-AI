@@ -19,3 +19,5 @@ Apply [`supabase/schema.sql`](supabase/schema.sql) in the Supabase SQL editor, t
 
 - `npm run typecheck` checks the TypeScript application code.
 - `npm run build` runs the type check and produces the production site in `dist/`.
+
+## Demo screen recording: https://drive.google.com/file/d/1MnX_hYrzrMRI14AitG0cD5pBZnpE4rwd/view?usp=drive_link
