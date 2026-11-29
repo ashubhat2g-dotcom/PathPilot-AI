@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+supabase/functions/.env
+supabase/.temp/
+node_modules/
+dist/

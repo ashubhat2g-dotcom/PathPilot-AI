@@ -1,0 +1,17 @@
+[functions.career-recommendations]
+verify_jwt = true
+
+[functions.skill-assessment]
+verify_jwt = true
+
+[functions.skill-gap-analysis]
+verify_jwt = true
+
+[functions.learning-roadmap]
+verify_jwt = true
+
+[functions.project-recommendations]
+verify_jwt = true
+
+[functions.career-mentor]
+verify_jwt = true
